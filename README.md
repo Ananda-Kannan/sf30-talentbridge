@@ -1,2 +1,3 @@
 # sf30-talentbridge
 A salesforce developer challenge
+Day 1: the first day of the challenge went ease. As i already know how to do these basic steps, i.e created two account of hiring companies with required details. wondering how exactly it will be useful... 
