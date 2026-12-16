@@ -8,3 +8,7 @@ Day 3: Yesterday was all about overcoming a struggle and getting to know. Today 
 
 Day 4: The data protection task is greatly benefitted me through usage, whereas I logically missed in Trailblazers. Need to learn and acknowledge the words of SF, need to communicate in polite manner when it comes to SF. I should make the commitments and plan times just for solely SF grammar, There is more than i just imagine. I'm setting back for the heavy purpose
 
+Day 5: I created a new user i.e hiring manager and a recruiter. After that a permission set of two for the different access within the single user known as Hiring Manager, where they can only read. For Recruiter they are capable of read, edit and access. The key difference between them is their role of conduct 
+When reaching upto the permission set, i got lost. like where to find the object to set a premises. 
+Solution: Here i looked into the core words like "object", "fields" and "login" and went through the searching in set up. tada! i got to know the access are available through these
+
