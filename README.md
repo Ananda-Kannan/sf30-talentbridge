@@ -12,3 +12,6 @@ Day 5: I created a new user i.e hiring manager and a recruiter. After that a per
 When reaching upto the permission set, i got lost. like where to find the object to set a premises. 
 Solution: Here i looked into the core words like "object", "fields" and "login" and went through the searching in set up. tada! i got to know the access are available through these
 
+Day 6: Today, I used to a very new experience with Flow Builder. The experience took me to the nostaglic way where I drew flow chart as a child, now I'm building the flow still as a child. 
+  OK the more I go deep with learning SF it creates moments like frequent check-ins from the first start. Here I realized "Why are we doing" and "What are we developing". Anyways this feels like a digital dairy as i update my daily routine here, wow how technically i grew. I see that in git writing in this style is un-professional but yeah I'm a beginner and fresher here who got to know the practical usage of technology. Let's stay steady and consistent here we go...
+
