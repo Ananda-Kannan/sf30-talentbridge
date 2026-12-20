@@ -15,3 +15,9 @@ Solution: Here i looked into the core words like "object", "fields" and "login" 
 Day 6: Today, I used to a very new experience with Flow Builder. The experience took me to the nostaglic way where I drew flow chart as a child, now I'm building the flow still as a child. 
   OK the more I go deep with learning SF it creates moments like frequent check-ins from the first start. Here I realized "Why are we doing" and "What are we developing". Anyways this feels like a digital dairy as i update my daily routine here, wow how technically i grew. I see that in git writing in this style is un-professional but yeah I'm a beginner and fresher here who got to know the practical usage of technology. Let's stay steady and consistent here we go...
 
+Day 7: It has been a week, feeling delight that i came through all this amazing lessons in the challenge. Confidence building in progress.
+  OK, today's task is all about apex codes, I don't know how to use this tool but a quick pick-up to a challenge made me aweful. This task is complicated for me because all of these concepts provided in instructions ain't enough, which means instructions are advised to follow steps. Not a complete tutorial. We need to do it all by our own knowledge. It was the longest exploration till date done by me. That's what a called as CHALLENGE. 
+  Developer console is the problem at first, as instructed i didn't find it there. and got to know we have enable it manually. There by went to set up page, search console, then enabled. After this Developer Console appeared in gear icon and it opens new tab
+  Applied the provided code, noticed the errors, check what was the literal given on day 4. Modified the the code to allow the right candidates in Apex
+  That's how the day 7  went. Getting ready for day 8...
+  
