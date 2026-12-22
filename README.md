@@ -22,3 +22,6 @@ Day 7: It has been a week, feeling delight that i came through all this amazing 
   That's how the day 7  went. Getting ready for day 8...
   
 Day 8: This task is what everyone expected the most for relief reasons, we just need to attach the code block provided in instructions and need to be careful while execution. As i learnt the apex coding in deep manner i understood the concept easily as i learnt in UG, now it seems to be real coder. That's all for the day
+
+Day 9: It almost took 2 days to enter the day 9. I was setting back through various learning and understanding the salesforce and Apex Coding tool. the ecosystem of it is all dependent on what we have created previously and its base cases are also recorded. 
+    Once I came to know about the Day 8 and Day 9, it is high time to learn the Apex, Queries, Developer Console, Apex class, Execute anonymous window, and workbench basics. Thereby many more steps to go forward and executing them is the real process. But the real success is.. able to explain those topics. For this we need to deep dive into the learning sources in case of mastering the Salesforce Developer :) By The Way. Getting aware of usage of repository. Enjoying the challenge. 
