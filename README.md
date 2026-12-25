@@ -31,3 +31,7 @@ Day 10: The tasks are getting late to submit in late nights due to proper resear
 
 Date: 25/12/26 at 00:21 (Merry Xmas!)
 Day 11: The loading of the additional candidates have been successfully added in today's code along with understanding the bad code. Most important learning today is an absolute acknowledgement of the Apex coding and its execution variation (execute and execute highlighted). So what changed my mind? The more we dig into the concept we must stick with it until it is done, and of course it takes time, give time to try, it will give a great experience in return. Onto the day 12.
+
+Date: 26/12/26 at 00:33 
+Day 12: Today, i learnt triggers function and its performance. Triggers are of two types namely 1. Before Trigger and 2. After Trigger. Both the triggers work different ways. Before trigger helps to remind what is the action we are going to take and confirms for further necessities. After Trigger prevents the action if it crosses the line against restricted rule. 
+  In Challenge, I added one code in Apex class and another code in Apex trigger of particular object(Application). Changed the Priya's stage to "Hired", this is where After Trigger takes action and Created a duplicate Application of Arjun Reddy, this is where Before Trigger takes action 
