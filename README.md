@@ -35,3 +35,9 @@ Day 11: The loading of the additional candidates have been successfully added in
 Date: 26/12/26 at 00:33 
 Day 12: Today, i learnt triggers function and its performance. Triggers are of two types namely 1. Before Trigger and 2. After Trigger. Both the triggers work different ways. Before trigger helps to remind what is the action we are going to take and confirms for further necessities. After Trigger prevents the action if it crosses the line against restricted rule. 
   In Challenge, I added one code in Apex class and another code in Apex trigger of particular object(Application). Changed the Priya's stage to "Hired", this is where After Trigger takes action and Created a duplicate Application of Arjun Reddy, this is where Before Trigger takes action 
+
+Date: 26/12/26 at 19:30 
+Day 13: A day of test. Today I tested yesterday's trigger, the duplicate check and hiring rule later the two hundred records. Testing is another part of verification process from the POV of a Client, where it ensures the whole project correction of requirement. 
+  The test of three triggers creates different scenario among the logic provided, and it changes the rule of hiring.
+
+Day 14:
