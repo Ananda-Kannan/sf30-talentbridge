@@ -48,3 +48,9 @@ Date: 26/12/26 at 20:30
   Correcting the teammate's code, in 'closeFilledJobs' a team mate did a mistake and we correct them using the way how the code works and where they did the mistake. So, the mistake is they did the SOQL operation inside the 'for' loop which is technically wrong.
   To fix this, we need to create the list of application and make the iteration run in right format. That's how the Apex code works in trigger
   What made the trigger run? Ans. creation of list for application and a SOQL operation should never be entered in loops.
+
+Day 15:
+Date: 27/12/26 at 21:34 
+  How a hiring manager sees the job openings and its applicants?
+  We need to share the object with hiring manager 'user' with the limits (only required fields has to accessed). At first we have to change the 'sharing setting' for Job Opening object from Access to Private. 
+  Hereafter nobody is allowed to see the job opening list. Now we write a program to share with certain users, that is task of today. We finished writing the code and executed it, now login as Hiring Manager: we can see the list of Job Opening 
