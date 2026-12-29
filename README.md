@@ -54,3 +54,11 @@ Date: 27/12/26 at 21:34
   How a hiring manager sees the job openings and its applicants?
   We need to share the object with hiring manager 'user' with the limits (only required fields has to accessed). At first we have to change the 'sharing setting' for Job Opening object from Access to Private. 
   Hereafter nobody is allowed to see the job opening list. Now we write a program to share with certain users, that is task of today. We finished writing the code and executed it, now login as Hiring Manager: we can see the list of Job Opening 
+
+Day 16:
+Date 29/12/26 at 23:48
+  The challenge is Exception handling. Whatever the code does must be known and it should be clarified by Error-Exception with clear message noting what was the error caused
+  The task is to create classes for stage, logger and applicationexception, before that we have to create a custom object called as Error Log with respected fields to let admins know what the error was and why it occurs
+  Copy pasting the code is easy but what it does should be must known so that we can convey where and what the error occured.. understand the code and write the exception is compulsory thumb rule for developers
+
+  
