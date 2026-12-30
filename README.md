@@ -61,4 +61,11 @@ Date 29/12/26 at 23:48
   The task is to create classes for stage, logger and applicationexception, before that we have to create a custom object called as Error Log with respected fields to let admins know what the error was and why it occurs
   Copy pasting the code is easy but what it does should be must known so that we can convey where and what the error occured.. understand the code and write the exception is compulsory thumb rule for developers
 
-  
+Day 17:
+Date 30/12/26 at 21:29
+  Creation of metadate has been made simple, the more focus on the records equals the data about the data should be carried throughout the project, which makes the business ride smooth
+  Today I created the a new metadata called as 'Recruiting Setting', added the required fields for the record and managed records for accurate and simple score visuals 
+  What i executed:
+  1. recruitment setting class
+  2. used the above class in trigger known as ApplicationTriggerHandler
+  3. a new job opening under orbit fintech
