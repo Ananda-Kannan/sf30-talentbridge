@@ -69,3 +69,10 @@ Date 30/12/26 at 21:29
   1. recruitment setting class
   2. used the above class in trigger known as ApplicationTriggerHandler
   3. a new job opening under orbit fintech
+
+Day 18:
+Date 30/12/26 at 23:20
+  The Queueable apex, a complete new word i listen recently. It was so related to query but combining with the apex classes was something needs to study. It was like synchronously and asynchronously queueing the records when updated and newly entering a record. 
+  In today's task I created the scorecard for the candidates to look competitive in candidate profiles. Ran it through the hand. After creating the required fields and new candidate details i understood the usage of queueable apex in Salesforce. 
+  P.S: Doing the work in office and studying, learning the concepts of Salesforce Developer along the way in night feels amazing to persist the aim. (wordless and emotionful)
+  
