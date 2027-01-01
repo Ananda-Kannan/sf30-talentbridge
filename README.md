@@ -75,4 +75,7 @@ Date 30/12/26 at 23:20
   The Queueable apex, a complete new word i listen recently. It was so related to query but combining with the apex classes was something needs to study. It was like synchronously and asynchronously queueing the records when updated and newly entering a record. 
   In today's task I created the scorecard for the candidates to look competitive in candidate profiles. Ran it through the hand. After creating the required fields and new candidate details i understood the usage of queueable apex in Salesforce. 
   P.S: Doing the work in office and studying, learning the concepts of Salesforce Developer along the way in night feels amazing to persist the aim. (wordless and emotionful)
-  
+
+Day 19:
+Date 1/1/27 at 22:20 (Happy New Year!!)
+Today, I learned about the flagging, batch and scheduling concept. It makes an impact in unwanted repeated task for the recruiter, where the flag plays as crucial role when a record become hinged or updated. Batch helps in executing the repeated task with fixed volume and scheduling makes the execution a final progress ensuring it reaches the expected destination. 
